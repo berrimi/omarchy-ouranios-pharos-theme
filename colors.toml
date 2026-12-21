@@ -1,0 +1,51 @@
+mode = "dark"
+
+accent = "#f3ae51"
+selection = "#1d4041"
+muted = "#799b9d"
+
+background = "#0d1d1e"
+dark_background = "#091617"
+darker_background = "#050f10"
+lighter_background = "#142829"
+
+foreground = "#e7cdad"
+dark_foreground = "#b29a7d"
+light_foreground = "#eed4b6"
+bright_foreground = "#f5dfc5"
+
+red = "#c8830b"
+orange = "#f0a432"
+yellow = "#ffc986"
+green = "#68c4c9"
+cyan = "#b3e4e6"
+blue = "#6faaae"
+magenta = "#caab86"
+
+bright_red = "#e2a34f"
+bright_yellow = "#ffe1bd"
+bright_green = "#94dde0"
+bright_cyan = "#bfeff2"
+bright_blue = "#8dc7ca"
+bright_magenta = "#dfc2a0"
+
+# Window borders: amber -> teal when focused, a quiet ash when not (2.4:1 against the background)
+hyprland_active_border = "rgba(c8995eee) rgba(3c5556ee) 45deg"
+hyprland_inactive_border = "rgba(5d6969cc)"
+
+# App icon palette (Files, Terminal, Browser...), pinned so the icons stay on the two hues
+icon_main = "#f3ae51"
+icon_main_end = "#f4bd74"
+icon_mark = "#e0a454"
+icon_paper = "#f5dfc5"
+icon_body = "#0d1d1e"
+icon_edge = "#799b9d"
+icon_ink = "#b29a7d"
+icon_shadow = "#050f10"
+icon_contrast = "#050f10"
+icon_red = "#c8830b"
+icon_orange = "#f0a432"
+
+# Terminal appearance (proposed upstream, not confirmed in a release): fully opaque, no blur, for readability
+# terminal_opacity = 1.0
+# terminal_blur = false
