@@ -3,6 +3,8 @@
 *Ouranios* is Greek for "of the heavens". This is the sky sister of the **Pharos** theme: the same two colors, tide-black teal for the surfaces and lamp amber for the ink,
 now over a real night sky. The wallpapers are four quarters of the heavens, north, east, south and west, drawn from real astronomy.
 
+![preview.png](preview.png)
+
 ## Install
 
 ```
