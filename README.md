@@ -1,5 +1,7 @@
 # Ouranios Pharos
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/ouranios-pharos)
+
 *Ouranios* is Greek for "of the heavens". This is the sky sister of the **Pharos** theme: the same two colors, tide-black teal for the surfaces and lamp amber for the ink,
 now over a real night sky. The wallpapers are four quarters of the heavens, north, east, south and west, drawn from real astronomy.
 
