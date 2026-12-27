@@ -76,3 +76,7 @@ Stills are 3840x2160 PNG. Videos are 2560x1440, 24 fps, silent H.264 (BT.709).
 ## Data and tools
 
 Star catalog and constellation lines: [d3-celestial](https://github.com/ofrohn/d3-celestial) by Olaf Frohn (BSD-3-Clause, stars keyed by Hipparcos number). Planets, moon, sun and sidereal time: [PyEphem](https://rhodesmill.org/pyephem/).
+
+---
+
+Licensed under the [MIT License](LICENSE).
